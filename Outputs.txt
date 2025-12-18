@@ -1,0 +1,23 @@
+Equal Share Portfolio Results:
+
+          Total Annualized Return: 0.9080410103957488
+
+          Total Daily Return: 0.0025670872240441955
+
+          Daily Correlation: 0.01654096929494641
+
+Equal Weight Portfolio Results:
+
+          Total Annualized Return: 1.1295690759498194
+
+          Total Daily Return: 0.0030041846862591814
+
+          Daily Correlation: 0.026653150167585755
+
+Monthly Rebalanced Equal Weight Portfolio Results:
+
+          Total Annualized Return: 1.0966904425511985
+
+          Total Daily Return: 0.002942256957829903
+
+          Daily Correlation: 0.023189931773935708
